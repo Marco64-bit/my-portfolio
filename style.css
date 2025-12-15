@@ -1,0 +1,208 @@
+/*
+selector {
+    property: value;
+    property: value;
+}
+*/
+body {
+    /*background-image: url("favicon.jpeg");*/
+    /*background-repeat: no-repeat;*/
+    /*background-size: cover;*/
+    background-color: bisque;
+}
+
+h1 {
+    font-size: 200%;
+    color: darkblue;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-style: italic;
+    font-variant: small-caps;
+    font-weight: bold;
+    border-width: 7px 14px;
+    /*border-width: 10px 15px 19px 4px;*/
+    border-style: solid;
+    border-color: red;
+    /*border-bottom: solid blue 8px;*/
+    /*border-left: solid blue 8px;*/
+    /*border: double 7px red;*/
+    padding: 40px 40px 10px 6px;
+    /*padding-top: 40px;*/
+    /*padding-right: 40px;*/
+    /*padding-bottom: 10px;*/
+    /*padding-left: 6px;*/
+    margin: 70px 20px;
+    /*margin-top: 50px;*/
+    /*margin-right: 30px;*/
+    /*margin-bottom: 70px;*/
+    /*margin-left: 20px;*/
+
+}
+
+h2 {
+    text-decoration: underline dotted;
+    font-size: 30px;
+    font-family: Arial, sans-serif;
+    font-style: italic;
+    font-weight: 700;
+    font-variant: small-caps;
+    color: rgba(255, 0, 0, 0.3);
+}
+
+.cl1 {
+    text-decoration: underline dashed;
+    color: royalblue;
+}
+
+ul {
+    color: blueviolet;
+}
+
+.cl2 {
+    color: aqua;
+}
+
+/*
+a has 4 states
+link when i
+ */
+
+a:link {
+    color: greenyellow;
+    text-decoration: none;
+}
+
+a:visited {
+    color: red;
+}
+
+a:hover {
+    color: aqua;
+    font-size: 23px;
+}
+
+a:active {
+    text-decoration: underline;
+    color: blueviolet;
+}
+
+#div1 {
+    background-color: aqua;
+}
+
+abbr {
+    cursor: help;
+}
+
+h3 {
+    display: inline-block;
+}
+
+code {
+    display: none;
+}
+
+table {
+    width: 75%;
+    margin: 0 auto;
+}
+
+td, th, caption {
+    height: 2rem;
+    padding-left: 0.5rem;
+    font-size: 1.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.overflow {
+    border: 9px solid black;
+    width: 300px;
+    height: 200px;
+    overflow: auto;
+}
+
+#flex-container {
+    background: navy;
+    min-height: 25rem;
+    padding: 20px;
+    display: flex;
+    /*flex-direction: row;*/
+    /*flex-wrap: wrap-reverse;*/
+    flex-flow: row wrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+#flex-container div {
+    width: 15rem;
+    height: 13rem;
+    background-color: rgba(255, 255, 255, 0.5);
+    font-weight: 900;
+    font-size: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.child1 {
+    background-color: pink;
+    margin: 10px;
+}
+
+.child2 {
+    background-color: greenyellow;
+    margin: 10px;
+}
+
+.child3 {
+    background-color: blue;
+    margin: 10px;
+}
+
+.child4 {
+    background-color: blueviolet;
+    margin: 10px;
+}
+
+footer p {
+    text-align: center;
+}
+
+.grid {
+    background: linear-gradient(lightseagreen, blue);
+    width: 700px;
+    height: 300px;
+    padding: 9px;
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-rows: 1fr 2fr 1fr;
+    grid-template-areas: "header header"
+                         "sidebar content"
+                         "footer footer";
+    row-gap: 8px;
+    column-gap: 8px;
+}
+
+#header{
+    grid-area: header;
+    background-color: #E1FEFE;
+}
+
+#content{
+    grid-area: content;
+    background-color: #82fed4;
+}
+
+#sidebar {
+    grid-area: sidebar;
+    background-color: #afedec;
+}
+
+#footer{
+    grid-area: footer;
+    background-color: #41e0ce;
+}
+
+.grid div{
+    text-align: center;
+}
